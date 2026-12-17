@@ -1,0 +1,271 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #1e3a4c;
+    background-color: #f0f9ff;
+}
+
+/* A. Header Styles */
+.site-header {
+    background: linear-gradient(135deg, #00b4d8, #FCC8FA);
+    color: #ffffff;
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 2.8rem;
+}
+
+.title-group h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #caf0f8;
+    font-weight: 300;
+}
+
+/* B. Navigation Styles */
+.main-nav {
+    background-color: #D3A0D1;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1rem 1.8rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.main-nav li a:hover {
+    background-color: #D98ED8;
+    color: #ffffff;
+}
+
+/* Main Container */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+section {
+    background-color: #ffffff;
+    margin-bottom: 2.5rem;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 119, 182, 0.08);
+}
+
+h2 {
+    color: #DE7FD5;
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid #48cae4;
+    display: inline-block;
+    padding-bottom: 0.3rem;
+}
+
+.section-desc {
+    color: #271A2E;
+    margin-bottom: 1.5rem;
+}
+
+/* C. Home / Hero Section */
+.hero-section {
+    text-align: center;
+}
+
+.intro-text {
+    max-width: 750px;
+    margin: 0 auto 1.5rem auto;
+    font-size: 1.1rem;
+    color: #3b5563;
+}
+
+.featured-figure img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.featured-figure figcaption {
+    margin-top: 0.6rem;
+    font-style: italic;
+    color: #5c7684;
+    font-size: 0.9rem;
+}
+
+/* D. About Section */
+.about-content h3 {
+    color: #EF80FF;
+    margin-top: 1.2rem;
+    margin-bottom: 0.4rem;
+    font-size: 1.25rem;
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+    text-align: justify;
+    color: #2c4351;
+}
+
+/* E. Gallery Section */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    background-color: #f8fcff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 119, 182, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px; /* Equal image sizes */
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06); /* Zoom hover effect */
+}
+
+.gallery-item figcaption {
+    padding: 0.9rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #33739D;
+    font-weight: 500;
+}
+
+/* F. Contact Section */
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: #1665C9;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #b5d5e5;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn {
+    padding: 0.75rem 1.8rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-submit {
+    background-color: #DD95EA;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #023e8a;
+    transform: translateY(-2px);
+}
+
+.btn-reset {
+    background-color: #E45E68;
+    color: #ffffff;
+}
+
+.btn-reset:hover {
+    background-color: #c1121f;
+    transform: translateY(-2px);
+}
+
+/* G. Footer Section */
+.site-footer {
+    background-color: #B1CCFF;
+    color: #18075C;
+    text-align: center;
+    padding: 1.8rem 1rem;
+    font-size: 0.95rem;
+}
+
+.site-footer p {
+    margin: 0.3rem 0;
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Place - Boracay Island</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- A. Header Section (Semantic) -->
+    <header class="site-header">
+        <div class="logo-container">
+            <span class="logo">🏝️</span>
+            <div class="title-group">
+                <h1>Discover Boracay</h1>
+                <p class="subtitle">The Tropical Paradise of the Philippines</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- B. Navigation Menu (Semantic) -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area (Semantic) -->
+    <main>
+
+        <!-- C. Home Section -->
+        <section id="home" class="hero-section">
+            <h2>Welcome to Boracay Island!</h2>
+            <p class="intro-text">
+                Step onto world-famous powdery white sand, swim in crystal-clear turquoise waters, 
+                and experience unforgettable golden sunsets in the heart of Aklan.
+            </p>
+            <figure class="featured-figure">
+                <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80" alt="Turquoise waters and white sand beach in Boracay">
+                <figcaption>Crystal-clear waters along Boracay's famous shoreline.</figcaption>
+            </figure>
+        </section>
+
+        <!-- D. About Section -->
+        <section id="about" class="content-section">
+            <h2>About Boracay</h2>
+            <article class="about-content">
+                <h3>Location</h3>
+                <p>
+                    Boracay is a small tropical island located approximately 315 kilometers south of Manila 
+                    and 2 kilometers off the northwest tip of Panay Island in the Western Visayas region of the Philippines. 
+                    It is part of the municipality of Malay in the province of Aklan. Accessible via Caticlan Airport 
+                    and a short boat ride across the tablas strait, the island stretches about 7 kilometers long and is 
+                    famous for its three main beach stations along White Beach.
+                </p>
+
+                <h3>History</h3>
+                <p>
+                    Long before it became an internationally acclaimed tourist destination, Boracay was inhabited by 
+                    the indigenous Ati people. During the Spanish era, it was known for its lush coconut groves and 
+                    fishing communities. It gained global recognition in the late 1970s and 1980s when foreign backpackers 
+                    discovered its untouched white sands and laid-back vibe. In 2018, the Philippine government closed 
+                    the island for six months to undergo a major environmental rehabilitation, successfully restoring 
+                    its pristine waters and strict eco-friendly regulations.
+                </p>
+
+                <h3>Why I Like It</h3>
+                <p>
+                    I love Boracay because it offers the perfect balance of relaxation and adventure. Whether I am 
+                    simply walking barefoot on the cool, powdery sand of White Beach, sailing on a traditional 
+                    <em>paraw</em> during sunset, or trying thrilling water activities like island hopping and snorkeling, 
+                    there is never a dull moment. The warm hospitality of the locals and the vibrant coastal atmosphere 
+                    make it my absolute favorite place to unwind.
+                </p>
+            </article>
+        </section>
+
+        <!-- E. Gallery Section -->
+        <section id="gallery" class="content-section">
+            <h2>Photo Gallery</h2>
+            <p class="section-desc">Explore the breathtaking beaches, sunsets, and coastal charm of Boracay.</p>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Powdery white sand beach">
+                    <figcaption>World-famous powdery white sand of White Beach.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=600&q=80" alt="Tropical palm trees and blue sea">
+                    <figcaption>Swaying coconut palms along Station 1.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=600&q=80" alt="Golden sunset over the ocean">
+                    <figcaption>Iconic golden sunset over the horizon.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80" alt="Crystal clear snorkeling waters">
+                    <figcaption>Vibrant marine life ideal for snorkeling and diving.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=600&q=80" alt="Gentle ocean waves">
+                    <figcaption>Calm turquoise waves perfect for swimming.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Island hopping boat view">
+                    <figcaption>Scenic island hopping around nearby coves.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- F. Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact Me</h2>
+            <p class="section-desc">Planning a trip to Boracay or want to share your favorite spot? Send a message!</p>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                    <button type="reset" class="btn btn-reset">Reset</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- G. Footer Section (Semantic) -->
+    <footer class="site-footer">
+        <p><strong>Crizy Mae B. Burlaza</strong> | CCS114 - Web Technologies (1CS-C)</p>
+        <p>&copy; 2026 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
